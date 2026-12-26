@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SocialConnect</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<main class="auth">
+  <h1 class="logo">SocialConnect</h1>
+  <p>Create an account to start sharing.</p>
+  <form id="auth" data-mode="register">
+    <input name="username" placeholder="Username" aria-label="Username" pattern="\w{3,20}" title="3-20 letters, numbers or _" required>
+    <input name="email" type="email" placeholder="Email" aria-label="Email" required>
+    <input name="password" type="password" placeholder="Password" aria-label="Password" minlength="8" required>
+    <button>Sign up</button>
+    <p class="error" role="alert"></p>
+  </form>
+  <p>Have an account? <a href="/login">Log in</a></p>
+</main>
+<script src="/js/auth.js"></script>
+</body>
+</html>
